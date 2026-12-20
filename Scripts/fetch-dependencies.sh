@@ -9,9 +9,10 @@ ZSIGN_REPO="https://github.com/zhlynn/zsign.git"
 # To update: set a newer commit here, build, sign a few apps, then commit.
 ZSIGN_REF="${ZSIGN_REF:-9299685bab7ef99827e06e5dfda93af747386590}"
 OPENSSL_INCLUDE_DIR="$VENDOR/openssl-include/openssl"
-# Must match the OpenSSL package version in project.yml and Package.swift.
-OPENSSL_TAG="${OPENSSL_TAG:-3.6.5000}"
-OPENSSL_RELEASE_API="https://api.github.com/repos/krzyzanowskim/OpenSSL/releases/tags/$OPENSSL_TAG"
+# Use the exact SwiftPM commit in Package.resolved, not the GitHub Releases API.
+OPENSSL_REPO="https://github.com/krzyzanowskim/OpenSSL.git"
+OPENSSL_REF="0a6149bff4fb00921ce0ec1811f726b166638095"
+OPENSSL_HEADERS="Frameworks/OpenSSL.xcframework/ios-arm64/OpenSSL.framework/Headers"
 
 mkdir -p "$VENDOR"
 
@@ -31,51 +32,37 @@ ln -sfn ../Vendor/zsign/src "$ROOT/ZSignKit/zsign"
 echo "==> Checking the sources SwiftIPA expects"
 for file in src/bundle.cpp src/bundle.h src/openssl.cpp src/openssl.h src/macho.cpp src/macho.h src/archo.cpp src/archo.h src/signing.cpp src/signing.h src/common/common.h src/common/mach-o.h; do
   if [ ! -f "$ZSIGN_DIR/$file" ]; then
-    echo "    missing: $file (zsign moved things around again, check ZSignBridge.mm and project.yml)" >&2
+    echo "    missing: $file (check the pinned zsign revision and project.yml)" >&2
+    exit 1
   fi
 done
 
-echo "==> Fetching OpenSSL headers for zsign's #include <openssl/...>"
-rm -rf "$VENDOR/openssl-include"
-mkdir -p "$OPENSSL_INCLUDE_DIR"
-
-TMP_ZIP="$(mktemp)"
-TMP_EXTRACT="$(mktemp -d)"
-trap 'rm -f "$TMP_ZIP"; rm -rf "$TMP_EXTRACT"' EXIT
-
-curl_retry() {
-  local attempt token
-  local -a curl_args=(-fsSL -A "SwiftIPA-fetch-dependencies")
-  token="${GH_TOKEN:-${GITHUB_TOKEN:-}}"
-  if [[ $# -eq 1 && "$1" == "$OPENSSL_RELEASE_API" && -n "$token" ]]; then
-    curl_args+=(-H "Authorization: Bearer $token")
+echo "==> Fetching OpenSSL headers from SwiftPM revision $OPENSSL_REF"
+TMP_OPENSSL="$(mktemp -d)"
+trap 'rm -rf -- "$TMP_OPENSSL"' EXIT
+git init -q "$TMP_OPENSSL"
+git -C "$TMP_OPENSSL" remote add origin "$OPENSSL_REPO"
+git -C "$TMP_OPENSSL" config remote.origin.promisor true
+git -C "$TMP_OPENSSL" config remote.origin.partialclonefilter blob:none
+git -C "$TMP_OPENSSL" -c protocol.version=2 fetch -q --depth 1 --filter=blob:none origin "$OPENSSL_REF"
+test "$(git -C "$TMP_OPENSSL" rev-parse FETCH_HEAD)" = "$OPENSSL_REF"
+git -C "$TMP_OPENSSL" sparse-checkout set --cone "$OPENSSL_HEADERS"
+git -C "$TMP_OPENSSL" checkout -q --detach FETCH_HEAD
+HEADERS_SRC="$TMP_OPENSSL/$OPENSSL_HEADERS"
+for header in ssl.h opensslv.h pkcs12.h x509.h; do
+  if [ ! -s "$HEADERS_SRC/$header" ]; then
+    echo "    Missing $header in the pinned OpenSSL iOS framework" >&2
+    exit 1
   fi
-  for attempt in 1 2 3 4 5; do
-    if curl "${curl_args[@]}" "$@"; then
-      return 0
-    fi
-    echo "    curl attempt $attempt failed, retrying in $((attempt * 3))s..." >&2
-    sleep $((attempt * 3))
-  done
-  return 1
-}
-
-DOWNLOAD_URL=$(curl_retry "$OPENSSL_RELEASE_API" | grep -o '"browser_download_url": *"[^"]*OpenSSL.xcframework.zip"' | head -1 | sed -E 's/.*"(https[^"]+)"/\1/')
-if [ -z "$DOWNLOAD_URL" ]; then
-  echo "    could not resolve the latest OpenSSL.xcframework.zip release asset" >&2
-  exit 1
-fi
-
-curl_retry -o "$TMP_ZIP" "$DOWNLOAD_URL"
-unzip -q "$TMP_ZIP" -d "$TMP_EXTRACT" "OpenSSL.xcframework/ios-arm64/OpenSSL.framework/Headers/*"
-
-HEADERS_SRC="$TMP_EXTRACT/OpenSSL.xcframework/ios-arm64/OpenSSL.framework/Headers"
-if [ ! -d "$HEADERS_SRC" ]; then
-  echo "    OpenSSL's xcframework layout changed, check Scripts/fetch-dependencies.sh" >&2
-  exit 1
-fi
-
+done
+rm -rf -- "$VENDOR/openssl-include"
+mkdir -p "$OPENSSL_INCLUDE_DIR"
 cp "$HEADERS_SRC"/*.h "$OPENSSL_INCLUDE_DIR/"
+# Framework headers use <OpenSSL/...>, while zsign uses <openssl/...>.
+# Both spellings resolve automatically on a case-insensitive filesystem.
+if [ ! -e "$VENDOR/openssl-include/OpenSSL" ]; then
+  ln -s openssl "$VENDOR/openssl-include/OpenSSL"
+fi
 
 echo
 echo "Done. Now run:"

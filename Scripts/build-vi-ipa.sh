@@ -2,10 +2,12 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 command -v xcodebuild >/dev/null || { echo "Cần macOS có Xcode để build IPA."; exit 1; }
-command -v xcodegen >/dev/null || brew install xcodegen
+printf '==> SwiftIPA source: %s\n' "$(git rev-parse HEAD)"
+xcodebuild -version
+command -v xcodegen >/dev/null || HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_CLEANUP=1 brew install xcodegen
 ./Scripts/fetch-dependencies.sh
 xcodegen generate
-xcodebuild -resolvePackageDependencies -project SwiftIPA.xcodeproj -scheme SwiftIPA
+xcodebuild -resolvePackageDependencies -project SwiftIPA.xcodeproj -scheme SwiftIPA -derivedDataPath build/vi
 xcodebuild build -project SwiftIPA.xcodeproj -scheme SwiftIPA -configuration Release \
   -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build/vi \
   CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM=""
