@@ -43,15 +43,15 @@ TMP_ZIP="$(mktemp)"
 TMP_EXTRACT="$(mktemp -d)"
 trap 'rm -f "$TMP_ZIP"; rm -rf "$TMP_EXTRACT"' EXIT
 
-AUTH_HEADER=()
-if [ -n "${GH_TOKEN:-${GITHUB_TOKEN:-}}" ]; then
-  AUTH_HEADER=(-H "Authorization: Bearer ${GH_TOKEN:-$GITHUB_TOKEN}")
-fi
-
 curl_retry() {
-  local attempt
+  local attempt token
+  local -a curl_args=(-fsSL -A "SwiftIPA-fetch-dependencies")
+  token="${GH_TOKEN:-${GITHUB_TOKEN:-}}"
+  if [[ $# -eq 1 && "$1" == "$OPENSSL_RELEASE_API" && -n "$token" ]]; then
+    curl_args+=(-H "Authorization: Bearer $token")
+  fi
   for attempt in 1 2 3 4 5; do
-    if curl -fsSL -A "SwiftIPA-fetch-dependencies" "${AUTH_HEADER[@]}" "$@"; then
+    if curl "${curl_args[@]}" "$@"; then
       return 0
     fi
     echo "    curl attempt $attempt failed, retrying in $((attempt * 3))s..." >&2
