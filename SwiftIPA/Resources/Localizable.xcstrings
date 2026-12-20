@@ -1,0 +1,5880 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "About": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giới thiệu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinzufügen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add Certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat hinzufügen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add Source": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelle hinzufügen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm nguồn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add a certificate in Settings first.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge zuerst in den Einstellungen ein Zertifikat hinzu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy thêm chứng chỉ trong Cài đặt trước."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add a certificate in the Certificates tab first.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge zuerst im Tab „Zertifikate“ ein Zertifikat hinzu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy thêm chứng chỉ trong mục Chứng chỉ trước."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add an AltStore or ESign-compatible repo URL to browse and sign apps straight from it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge eine AltStore- oder ESign-kompatible Repo-URL hinzu, um Apps direkt daraus zu laden und zu signieren."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm URL nguồn tương thích với AltStore hoặc ESign để duyệt và ký ứng dụng từ nguồn đó."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Advanced": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erweitert"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nâng cao"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Allow Arbitrary Network Loads": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beliebige Netzwerkverbindungen erlauben"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép mọi kết nối mạng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "App": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "App extensions and plug-ins increase signing time and can fail on some certificates.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Erweiterungen und Plug-ins verlängern die Signierzeit und können bei manchen Zertifikaten fehlschlagen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiện ích mở rộng và plug-in làm chậm quá trình ký và có thể không tương thích với một số chứng chỉ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Appearance": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erscheinungsbild"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giao diện"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Append suffix": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suffix anhängen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm hậu tố"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Applies to every app you sign unless you change it for that sign, or a preset overrides it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gilt für jede App, die du signierst, außer du änderst es für diesen einen Vorgang oder ein Preset überschreibt es."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Áp dụng cho mọi ứng dụng anh ký, trừ khi đổi ở lượt ký hoặc chọn mẫu cấu hình khác."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Applying modifiers…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifikatoren werden angewendet…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang áp dụng thay đổi…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Automatic": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tự động"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Batch Sign": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stapel signieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký hàng loạt"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Before your first direct install, iOS needs to trust SwiftIPA's local certificate. Do this once — every install after is a single tap.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vor der ersten Direktinstallation muss iOS SwiftIPAs lokalem Zertifikat vertrauen. Einmal erledigt, ist jede weitere Installation nur noch ein Tap."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài trực tiếp cần chứng chỉ máy chủ mà iOS tin cậy."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Brought in \\(imported) app(s) shared from another app.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(imported) App(s) aus einer anderen App übernommen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã nhập \\(imported) ứng dụng được chia sẻ từ app khác."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Build": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản dựng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Bundle ID": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bundle-ID"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã ứng dụng (Bundle ID)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Bundled Watch app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enthält Watch-App"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng Watch đi kèm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Cached": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Cache"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã lưu đệm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Cancel": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hủy"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Certificate (.p12)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat (.p12)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ (.p12)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Certificate Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikatsname"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Certificate expiring soon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat läuft bald ab"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ sắp hết hạn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Certificates": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikate"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Changelog": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Änderungsprotokoll"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhật ký thay đổi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Check for Updates": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach Updates suchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra cập nhật"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Choose a preset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset auswählen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn mẫu cấu hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Choose…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswählen…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Clear Cache": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache leeren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa bộ nhớ đệm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Close": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Compatibility": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kompatibilität"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tương thích"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Could not check for updates.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates konnten nicht geprüft werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không kiểm tra được bản cập nhật."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't load the local server certificate.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das lokale Serverzertifikat konnte nicht geladen werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được chứng chỉ máy chủ nội bộ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't reach that source.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Quelle konnte nicht erreicht werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không truy cập được nguồn này."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't read this .p12 certificate file.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese .p12-Zertifikatsdatei konnte nicht gelesen werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được tệp chứng chỉ .p12 này."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't read this provisioning profile.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Provisioning-Profil konnte nicht gelesen werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được hồ sơ cấp phép này."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't repack the signed app into an IPA.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die signierte App konnte nicht wieder zu einer IPA gepackt werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đóng gói lại được ứng dụng đã ký thành IPA."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't unpack this IPA.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese IPA konnte nicht entpackt werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không giải nén được IPA này."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Custom": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benutzerdefiniert"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Customized": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Angepasst"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Dark": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dunkel"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tối"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Days Remaining": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verbleibende Tage"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Số ngày còn lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Default": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mặc định"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Default Signing Options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard-Signieroptionen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chọn ký mặc định"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Delete": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Delete Certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat löschen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Design": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Design"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thiết kế"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Design forces an app to use, or not use, iOS 26's Liquid Glass redesign. Not every app supports being switched either way.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Design erzwingt, dass eine App das Liquid-Glass-Redesign von iOS 26 verwendet oder nicht verwendet. Nicht jede App unterstützt beide Richtungen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi chế độ giao diện Liquid Glass của iOS 26. Không phải ứng dụng nào cũng hỗ trợ đổi chế độ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Didn't Work? Try Wi-Fi Method": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hat nicht geklappt? WLAN-Methode versuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không được? Thử qua Wi-Fi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Didn't Work? Try Without Trusting a Certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hat nicht geklappt? Ohne Zertifikat-Vertrauen versuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không được? Thử cách cài khác"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Disable Liquid Glass": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquid Glass deaktivieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tắt Liquid Glass"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Display Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeigename"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên hiển thị"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Done": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xong"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Done in %.1fs.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fertig in %.1fs."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tất sau %.1f giây."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Done instantly from cache.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sofort aus dem Cache erledigt."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tất ngay bằng bản lưu đệm."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Download": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herunterladen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải xuống"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Download IPA": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA herunterladen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải IPA"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Download from URL": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von URL herunterladen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải từ URL"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Encrypted": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verschlüsselt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã mã hóa"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Encrypted binary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verschlüsselte Binärdatei"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp thực thi được mã hóa"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Entitlements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entitlements"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quyền ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Executables": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Programme"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp thực thi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Expired": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abgelaufen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã hết hạn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Expires": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft ab"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hết hạn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Expiring soon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Läuft bald ab"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sắp hết hạn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Export IPA": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA exportieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xuất IPA"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Export IPA works every time — open it with AltStore, Sideloadly, or TrollStore. Direct on-device install depends on your iOS version and network, so it doesn't always succeed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA-Export funktioniert immer — öffne sie mit AltStore, Sideloadly oder TrollStore. Die Direktinstallation hängt von deiner iOS-Version und deinem Netzwerk ab und klappt nicht immer."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có thể xuất IPA để mở bằng công cụ cài tương thích. Cài trực tiếp phụ thuộc vào phiên bản iOS và mạng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Extensions (\\(report.plugins.count))": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erweiterungen (\\(report.plugins.count))"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiện ích (\\(report.plugins.count))"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fehlgeschlagen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thành công"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Files": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateien"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Files App Access": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zugriff über Dateien-App"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Truy cập từ ứng dụng Tệp"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Findings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Befunde"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kết quả kiểm tra"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force File Sharing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dateifreigabe erzwingen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật chia sẻ tệp"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force Full Screen": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollbild erzwingen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bắt buộc toàn màn hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force Game Mode": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spielmodus erzwingen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật Chế độ trò chơi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force Liquid Glass": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquid Glass erzwingen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật Liquid Glass"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force Localized Display Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokalisierten Anzeigenamen erzwingen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Áp dụng tên cho mọi ngôn ngữ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force Localized Display Name overrides the app name shown under every language the app supports, not just the default one.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erzwingt den Anzeigenamen in jeder von der App unterstützten Sprache, nicht nur in der Standardsprache."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên mới thay thế tên hiển thị trong mọi ngôn ngữ ứng dụng hỗ trợ, không chỉ ngôn ngữ mặc định."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force ProMotion (120Hz)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProMotion erzwingen (120Hz)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật ProMotion (120 Hz)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Force Re-sign (skip zsign's own cache)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu signieren erzwingen (zsign-eigenen Cache überspringen)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký lại không dùng bộ nhớ đệm zsign"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Found an identical signed build in cache — skipping re-sign…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identischen signierten Build im Cache gefunden — Neusignierung wird übersprungen…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm thấy bản đã ký giống hệt trong bộ nhớ đệm, không cần ký lại…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Frameworks (\\(report.frameworks.count))": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frameworks (\\(report.frameworks.count))"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thư viện (\\(report.frameworks.count))"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "From Provisioning Profile": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Provisioning-Profil"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lấy từ hồ sơ cấp phép"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Get": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laden"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "I've Trusted It — Continue": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vertraut — weiter"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiếp tục"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "IPA URL": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA-URL"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL của IPA"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Identity": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identität"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Danh tính"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Import IPA": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA importieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập IPA"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Import Tweak": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweak importieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập phần tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Import a .dylib or .deb file to inject it into apps you sign.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importiere eine .dylib- oder .deb-Datei, um sie in signierte Apps einzuschleusen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập tệp .dylib hoặc .deb để dùng khi ký ứng dụng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Import a .p12 and its matching .mobileprovision to start signing.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importiere eine .p12-Datei und das passende .mobileprovision, um mit dem Signieren zu starten."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập tệp .p12 và hồ sơ .mobileprovision tương ứng để bắt đầu ký."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Import an IPA, download one from a source, or share one in from another app.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importiere eine IPA, lade eine von einer Quelle herunter, oder teile eine aus einer anderen App."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập IPA, tải từ một nguồn hoặc chia sẻ từ app khác vào đây."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Importing \\(importingCount) apps…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(importingCount) Apps werden importiert…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang nhập \\(importingCount) ứng dụng…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Importing…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird importiert…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang nhập…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Inject Weakly": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwach einschleusen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhúng dưới dạng phụ thuộc không bắt buộc"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Inject into Extensions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Erweiterungen einschleusen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhúng vào tiện ích mở rộng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Inspect": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untersuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Inspector": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspektor"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thông tin kiểm tra"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Install": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Install After Signing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach dem Signieren installieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài sau khi ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Install on this device": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf diesem Gerät installieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài trên thiết bị này"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Instant": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sofort"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tức thì"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Instant-Resign Cache": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sofort-Neusignier-Cache"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ nhớ đệm ký lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Invalid certificate.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungültiges Zertifikat."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ không hợp lệ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Keep original": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original behalten"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ nguyên"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Keep original names and IDs": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originalnamen und IDs behalten"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ nguyên tên và mã"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Leave this untouched to sign with the entitlements baked into your provisioning profile.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lass dies unverändert, um mit den Entitlements aus deinem Provisioning-Profil zu signieren."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ nguyên để dùng các quyền có trong hồ sơ cấp phép đã chọn."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Library": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bibliothek"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thư viện"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Light": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hell"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sáng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Light Blue & Black": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hellblau & Schwarz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xanh nhạt và đen"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Light Blue & White": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hellblau & Weiß"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xanh nhạt và trắng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Load Preset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset laden"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng mẫu cấu hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Localizations (\\(report.localizations.count))": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokalisierungen (\\(report.localizations.count))"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ngôn ngữ (\\(report.localizations.count))"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Minimum iOS": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimales iOS"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS tối thiểu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Minimum iOS Version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimale iOS-Version"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phiên bản iOS tối thiểu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Modifiers": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifikatoren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chỉnh ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Network": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Netzwerk"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mạng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nein"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No .app bundle was found inside the Payload folder.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Payload-Ordner wurde kein .app-Bundle gefunden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy gói .app trong thư mục Payload."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No .dylib was found inside this .deb package.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In diesem .deb-Paket wurde keine .dylib gefunden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy tệp .dylib trong gói .deb."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No arm64 slice": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein arm64-Slice"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thiếu kiến trúc arm64"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No certificates yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Zertifikate"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No presets yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Presets"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có mẫu cấu hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No saved presets yet. Configure signing below, then save it as a preset.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine gespeicherten Presets. Konfiguriere unten die Signierung und speichere sie als Preset."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa lưu mẫu nào. Chỉnh tùy chọn ký bên dưới rồi lưu thành mẫu."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No signing certificate is selected.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es ist kein Signierzertifikat ausgewählt."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa chọn chứng chỉ ký."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No sources yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Quellen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có nguồn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No tweaks imported yet. Add .dylib or .deb files from Settings → Tweak Library.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Tweaks importiert. Füge .dylib- oder .deb-Dateien unter Einstellungen → Tweak-Bibliothek hinzu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa nhập phần tùy chỉnh nào. Thêm .dylib hoặc .deb trong Cài đặt → Thư viện tùy chỉnh."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "No tweaks yet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine Tweaks"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có phần tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "OK": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "One-time setup": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einmalige Einrichtung"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thiết lập ban đầu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Only needed once, ever.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nur einmal nötig, für immer."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ cần thiết lập một lần."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Open in Safari Instead": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stattdessen in Safari öffnen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở bằng Safari"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optionen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chọn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Orange & Black": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orange & Schwarz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cam và đen"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Orange & White": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orange & Weiß"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cam và trắng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Original bundle ID: \\(entry.originalBundleIdentifier ?? entry.bundleIdentifier)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ursprüngliche Bundle-ID: \\(entry.originalBundleIdentifier ?? entry.bundleIdentifier)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã ứng dụng gốc: \\(entry.originalBundleIdentifier ?? entry.bundleIdentifier)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "P12 Password": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "P12-Passwort"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mật khẩu P12"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Preset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mẫu cấu hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Preset name": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset-Name"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên mẫu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Presets": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presets"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mẫu cấu hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Progress": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fortschritt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiến độ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Provisioned Devices": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provisionierte Geräte"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thiết bị được cấp phép"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Provisioning Profile (.mobileprovision)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provisioning-Profil (.mobileprovision)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hồ sơ cấp phép (.mobileprovision)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Queued": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Warteschlange"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Queued…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Warteschlange…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Random suffix": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zufälliges Suffix"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hậu tố ngẫu nhiên"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Re-check Expiry": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ablauf erneut prüfen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra lại hạn dùng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Ready to install over your local network.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereit zur Installation über dein lokales Netzwerk."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sẵn sàng cài qua mạng nội bộ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Red & Black": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rot & Schwarz"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đỏ và đen"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Red & White": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rot & Weiß"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đỏ và trắng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Removal": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thành phần cần loại bỏ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove App Extensions": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Erweiterungen entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa tiện ích mở rộng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove Embedded Provisioning": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingebettetes Provisioning entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa hồ sơ cấp phép nhúng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove Localizations Except English": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lokalisierungen außer Englisch entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa các ngôn ngữ ngoài tiếng Anh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove URL Schemes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL-Schemes entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa sơ đồ URL"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove Watch App": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watch-App entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa ứng dụng Watch"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Rename": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umbenennen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi tên"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Rename App": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App umbenennen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi tên ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Repacking IPA…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA wird neu gepackt…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang đóng gói IPA…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Repository URL": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repository-URL"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL nguồn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Reset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurücksetzen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Reset every default signing option?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wirklich alle Standard-Signieroptionen zurücksetzen?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại mọi tùy chọn ký mặc định?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Reset to Certificate Default": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf Zertifikat-Standard zurücksetzen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục chứng chỉ mặc định"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Reset to Defaults": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf Standard zurücksetzen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục mặc định"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Revoked": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widerrufen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã thu hồi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Save": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichern"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Save Current as Preset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuelles als Preset speichern"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu cấu hình hiện tại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Save Preset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset speichern"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu mẫu cấu hình"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Save one from the signing sheet when you sign an app.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichere eines aus dem Signier-Dialog, wenn du eine App signierst."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anh có thể lưu mẫu từ màn hình ký ứng dụng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Search your library": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bibliothek durchsuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm trong thư viện"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Sending to SwiftIPA…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird an SwiftIPA gesendet…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang gửi tới SwiftIPA…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Set as Default": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als Standard festlegen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt làm mặc định"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Settings": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Shared from another app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus einer anderen App geteilt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Được chia sẻ từ app khác"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Sign": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Sign All": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle signieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký tất cả"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signiert"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing Identity": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signier-Identität"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Danh tính ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing Info": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signierinfo"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thông tin ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing Presets": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signier-Presets"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mẫu tùy chọn ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing failed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signieren fehlgeschlagen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký ứng dụng thất bại."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing with zsign…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signieren mit zsign…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang ký bằng zsign…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Source on GitHub": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellcode auf GitHub"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã nguồn trên GitHub"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Sources": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nguồn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Start": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bắt đầu"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Status": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trạng thái"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Suffix": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suffix"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hậu tố"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "SwiftIPA couldn't prepare its local server certificate.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA konnte sein lokales Serverzertifikat nicht vorbereiten."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA không chuẩn bị được chứng chỉ máy chủ nội bộ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "SwiftIPA doesn't have a saved password for this certificate. Re-add it from Certificates.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA hat kein gespeichertes Passwort für dieses Zertifikat. Füge es unter Zertifikate erneut hinzu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA chưa lưu mật khẩu cho chứng chỉ này. Hãy thêm lại trong mục Chứng chỉ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Team": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Team"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhóm phát triển"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Team ID": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Team-ID"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã nhóm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "That password doesn't unlock this .p12 file.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Passwort entsperrt diese .p12-Datei nicht."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mật khẩu này không mở được tệp .p12."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The app is missing its Info.plist.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der App fehlt ihre Info.plist."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng thiếu Info.plist."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The executable is truncated or damaged.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Programmdatei ist abgeschnitten oder beschädigt."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp thực thi bị thiếu dữ liệu hoặc bị hỏng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The first time you do this, iOS will ask you to trust SwiftIPA's local certificate in Settings → General → VPN & Device Management.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beim ersten Mal fragt iOS dich, ob du dem lokalen Zertifikat von SwiftIPA unter Einstellungen → Allgemein → VPN & Geräteverwaltung vertraust."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ tiếp tục nếu iOS xác minh được chứng chỉ máy chủ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The signing engine isn't built into this copy of SwiftIPA. Run Scripts/fetch-dependencies.sh, then rebuild in Xcode.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Signier-Engine ist in dieser Kopie von SwiftIPA nicht eingebaut. Führe Scripts/fetch-dependencies.sh aus und baue das Projekt in Xcode neu."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản SwiftIPA này chưa có bộ ký. Chạy Scripts/fetch-dependencies.sh rồi build lại bằng Xcode."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This .deb package looks corrupted.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses .deb-Paket sieht beschädigt aus."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói .deb này có vẻ bị hỏng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This .deb uses \\(name) compression, which SwiftIPA can't unpack yet. Re-export it as a raw .dylib instead.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses .deb verwendet \\(name)-Komprimierung, die SwiftIPA noch nicht entpacken kann. Exportiere es stattdessen als rohe .dylib."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA chưa giải nén được .deb dùng kiểu nén \\(name). Hãy xuất lại dưới dạng .dylib."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This IPA embeds a watchOS companion app. Remove it in Modifiers if you don't need it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese IPA enthält eine watchOS-Begleit-App. Entferne sie unter Modifikatoren, falls du sie nicht brauchst."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA có ứng dụng watchOS đi kèm. Nếu không cần, xóa ở phần Tùy chỉnh ứng dụng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This app is no longer in your library.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese App ist nicht mehr in deiner Bibliothek."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng không còn trong thư viện."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This app was removed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese App wurde entfernt."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa ứng dụng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This doesn't look like a valid IPA file.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das sieht nicht nach einer gültigen IPA-Datei aus."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp này có vẻ không phải IPA hợp lệ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This doesn't look like an AltStore or ESign source.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das sieht nicht nach einer AltStore- oder ESign-Quelle aus."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đây có vẻ không phải nguồn dạng AltStore hoặc ESign."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This file is not a Mach-O executable.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Datei ist keine Mach-O-Programmdatei."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp này không phải ứng dụng thực thi Mach-O."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This isn't a valid .deb package.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ist kein gültiges .deb-Paket."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đây không phải gói .deb hợp lệ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Trust Certificate Again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zertifikat erneut vertrauen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra lại chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Trust SwiftIPA's Local Certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA' lokalem Zertifikat vertrauen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ nội bộ SwiftIPA"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Try Again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Try the No-Trust Method Instead": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stattdessen Methode ohne Vertrauen versuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử cách cài khác"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Try the Wi-Fi Method Instead": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stattdessen WLAN-Methode versuchen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử cách cài qua Wi-Fi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Tweak Library": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweak-Bibliothek"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thư viện tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Tweaks": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweaks"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phần tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "URL Schemes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL-Schemes"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sơ đồ URL"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Uncompressed Size": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unkomprimierte Größe"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kích thước chưa nén"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Unknown": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekannt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không rõ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Unknown expiry": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbekanntes Ablaufdatum"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không rõ hạn dùng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Unpacking IPA…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA wird entpackt…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang giải nén IPA…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Unrestricted Entitlements": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uneingeschränkte Entitlements"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quyền không hạn chế"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Unsigned": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsigniert"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Untitled app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unbenannte App"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng chưa có tên"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Update to \\(updateResult.latestVersion) available": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update auf \\(updateResult.latestVersion) verfügbar"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có bản cập nhật \\(updateResult.latestVersion)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Use Instant-Resign Cache": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sofort-Neusignier-Cache verwenden"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng bộ nhớ đệm ký lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Used \\(preset.useCount) time(s)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(preset.useCount) Mal verwendet"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã dùng \\(preset.useCount) lần"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Valid": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gültig"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hợp lệ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Version": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phiên bản"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Works with AltStore and ESign-format sources.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funktioniert mit AltStore- und ESign-Quellen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tương thích với nguồn dạng AltStore và ESign."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Yes": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "You're up to date.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du bist auf dem neuesten Stand."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anh đang dùng bản mới nhất."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Your library is empty": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deine Bibliothek ist leer"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thư viện chưa có ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "\\(certificate.name) expires in 3 days. Resign your library before it goes dark.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(certificate.name) läuft in 3 Tagen ab. Signiere deine Bibliothek neu, bevor es ungültig wird."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ \\(certificate.name) hết hạn sau 3 ngày. Hãy ký lại ứng dụng trước khi hết hạn."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "\\(metadata.plugins.count) extension(s)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(metadata.plugins.count) Erweiterung(en)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(metadata.plugins.count) tiện ích mở rộng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "\\(options.injectedDylibIDs.count) tweak(s)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(options.injectedDylibIDs.count) Tweak(s)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(options.injectedDylibIDs.count) phần tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "\\(relativePath) has no arm64 architecture and can't run on a real iPhone or iPad.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(relativePath) hat keine arm64-Architektur und läuft nicht auf einem echten iPhone oder iPad."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(relativePath) không có kiến trúc arm64, không thể chạy trên iPhone hoặc iPad thật."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "\\(relativePath) still has its App Store FairPlay encryption. Signing will proceed, but this executable is likely a cracked or DRM-protected build.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(relativePath) hat noch die FairPlay-Verschlüsselung des App Store. Das Signieren läuft weiter, aber diese Datei ist vermutlich ein gecrackter oder DRM-geschützter Build."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "\\(relativePath) vẫn có mã hóa FairPlay của App Store. Tệp này có thể bị giới hạn khi chạy."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "com.example.app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "com.beispiel.app"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "com.example.app"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "https://example.com/app.ipa": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://beispiel.de/app.ipa"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com/app.ipa"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "https://example.com/repo.json": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://beispiel.de/repo.json"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://example.com/repo.json"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "iTunes File Sharing": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iTunes-Dateifreigabe"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chia sẻ tệp qua iTunes"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "no plug-ins": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "keine Plug-ins"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có plug-in"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "no watch app": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "keine Watch-App"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có ứng dụng Watch"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove all signed apps?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle signierten Apps entfernen?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi ứng dụng đã ký?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove all imported apps?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle importierten Apps entfernen?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi ứng dụng đã nhập?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove all certificates?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Zertifikate entfernen?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi chứng chỉ?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Reset SwiftIPA completely?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA komplett zurücksetzen?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại toàn bộ SwiftIPA?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This deletes every signed app from your library. Their original imported IPAs are removed too.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies löscht jede signierte App aus deiner Bibliothek. Die ursprünglich importierten IPAs werden ebenfalls entfernt."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi ứng dụng đã ký trong thư viện, kể cả IPA gốc đã nhập của chúng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This deletes every app in your library that hasn't been signed yet. Signed apps are left alone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies löscht jede App in deiner Bibliothek, die noch nicht signiert wurde. Signierte Apps bleiben unberührt."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa những ứng dụng chưa ký. Các ứng dụng đã ký vẫn được giữ lại."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This deletes every certificate, its saved password, and its expiry tracking.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies löscht jedes Zertifikat, sein gespeichertes Passwort und die Ablaufüberwachung."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi chứng chỉ, mật khẩu đã lưu và thông tin theo dõi hạn dùng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This deletes your entire library, all certificates, tweaks, presets, sources, and the signing cache, and resets every setting. There's no undo.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies löscht deine gesamte Bibliothek, alle Zertifikate, Tweaks, Vorlagen, Quellen und den Signier-Cache und setzt jede Einstellung zurück. Es gibt kein Rückgängig."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa thư viện, chứng chỉ, tùy chỉnh, mẫu, nguồn, bộ nhớ đệm và đặt lại mọi cài đặt. Không thể hoàn tác."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Reset Everything": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles zurücksetzen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại toàn bộ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove All Signed Apps": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle signierten Apps entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi ứng dụng đã ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove All Imported Apps": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle importierten Apps entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi ứng dụng đã nhập"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Remove All Certificates": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Zertifikate entfernen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mọi chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "These remove data from this device only and can't be undone.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dies entfernt Daten nur von diesem Gerät und kann nicht rückgängig gemacht werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ xóa dữ liệu trên thiết bị này và không thể hoàn tác."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "View App Folder": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Ordner anzeigen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở thư mục ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Storage": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu trữ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Opens SwiftIPA's Documents folder in the Files app — imported and signed IPAs, certificates, tweaks, and presets all live there.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet den Dokumente-Ordner von SwiftIPA in der Dateien-App — importierte und signierte IPAs, Zertifikate, Tweaks und Vorlagen liegen dort."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở thư mục Tài liệu của SwiftIPA trong ứng dụng Tệp. IPA, chứng chỉ, tùy chỉnh và mẫu được lưu tại đó."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Preparing install…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation wird vorbereitet…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị cài…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Waiting for iOS…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warte auf iOS…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ iOS…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Sending payload…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payload wird gesendet…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang truyền gói cài…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Installing…": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird installiert…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang cài đặt…"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Install failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation fehlgeschlagen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt thất bại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Confirm the install prompt from iOS.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestätige die Installationsabfrage von iOS."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy xác nhận hộp thoại cài đặt của iOS."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Keep SwiftIPA open until the transfer finishes.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lass SwiftIPA offen, bis die Übertragung fertig ist."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ SwiftIPA mở cho tới khi truyền xong."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Watch your Home Screen, the app appears there in a moment.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schau auf deinen Home-Bildschirm, die App erscheint dort gleich."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra Màn hình chính, ứng dụng sẽ xuất hiện sau ít phút."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "SwiftIPA can't install over itself, iOS closes it mid-transfer. Use Export IPA and install it with another signer.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA kann sich nicht selbst überschreiben, iOS beendet die App mitten in der Übertragung. Nutze Export IPA und installiere es mit einem anderen Signer."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA không tự cài đè được vì iOS sẽ đóng app giữa chừng. Hãy xuất IPA và dùng công cụ cài khác."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "%@ is added automatically when a tweak needs CydiaSubstrate.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ wird automatisch hinzugefügt, wenn ein Tweak CydiaSubstrate braucht."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ được tự động thêm khi phần tùy chỉnh cần CydiaSubstrate."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "%@ needs CydiaSubstrate or ElleKit. Import ElleKit's .deb (or libellekit.dylib) in the Tweak Library, then sign again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ braucht CydiaSubstrate oder ElleKit. Importiere die .deb von ElleKit (oder libellekit.dylib) in der Tweak-Bibliothek und signiere dann erneut."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ cần CydiaSubstrate hoặc ElleKit. Thêm .deb của ElleKit hoặc libellekit.dylib vào Thư viện tùy chỉnh rồi ký lại."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "%lld changed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld geändert"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã đổi %lld mục"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "1. Open …\n2. Tap …\n3. …": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Öffne …\n2. Tippe auf …\n3. …"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1. Mở …\n2. Chạm …\n3. …"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Add .dylib or .deb": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ".dylib oder .deb hinzufügen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm .dylib hoặc .deb"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Appearance, compatibility, removal, network, entitlements and speed settings.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darstellung, Kompatibilität, Entfernen, Netzwerk, Entitlements und Geschwindigkeit."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chọn giao diện, tương thích, xóa thành phần, mạng, quyền và tốc độ."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Bug": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lỗi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Bugs & Issues": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugs & Probleme"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lỗi và góp ý"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Cache": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cache"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bộ nhớ đệm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Certificate bundle ID: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bundle-ID des Zertifikats: %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã ứng dụng của chứng chỉ: %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't read a bundle ID from this certificate's profile, so the original is kept.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus dem Profil dieses Zertifikats konnte keine Bundle-ID gelesen werden, daher bleibt die ursprüngliche erhalten."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được mã ứng dụng từ hồ sơ của chứng chỉ này, nên giữ mã gốc."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Fast Packaging": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schnelles Packen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng gói nhanh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Fast Packaging skips compressing the signed IPA. Signing finishes a lot quicker, the IPA just takes more space.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schnelles Packen überspringt das Komprimieren der signierten IPA. Das Signieren geht deutlich schneller, die IPA braucht nur mehr Speicher."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng gói nhanh bỏ qua bước nén IPA đã ký. Ký nhanh hơn nhưng file lớn hơn."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Feature Request": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funktionswunsch"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đề xuất tính năng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "From certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vom Zertifikat"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Import Failed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import fehlgeschlagen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập thất bại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Include Device Info": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geräteinfos anhängen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kèm thông tin thiết bị"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "May not load without: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lädt eventuell nicht ohne: %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Có thể không tải được nếu thiếu: %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "More Options": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Optionen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chọn khác"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Needs ElleKit – import its .deb first": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Braucht ElleKit – importiere zuerst dessen .deb"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần ElleKit, hãy nhập tệp .deb của ElleKit trước"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Only what's shown here is added. Nothing is sent until you submit the issue on GitHub.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es wird nur hinzugefügt, was hier angezeigt wird. Nichts wird gesendet, bis du das Issue auf GitHub abschickst."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ đính kèm nội dung đang hiển thị. Không gửi gì cho đến khi anh đăng vấn đề trên GitHub."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Open Issue on GitHub": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Issue auf GitHub öffnen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở vấn đề trên GitHub"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Opens github.com with the issue already filled in. You need a GitHub account to submit it.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet github.com mit bereits ausgefülltem Issue. Zum Abschicken brauchst du ein GitHub-Konto."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở GitHub với nội dung đã điền sẵn. Cần tài khoản GitHub để đăng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Original bundle ID: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ursprüngliche Bundle-ID: %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã ứng dụng gốc: %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Question": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frage"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Câu hỏi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Re-sign": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu signieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Rename Tweak": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweak umbenennen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi tên phần tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Report": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meldung"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Báo cáo"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Short summary": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kurze Zusammenfassung"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tóm tắt ngắn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signs as: %@": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird signiert als: %@"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ký với mã: %@"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Speed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geschwindigkeit"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tốc độ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Steps to Reproduce": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schritte zum Nachstellen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các bước tái hiện"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Stop Using as Substrate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht mehr als Substrate verwenden"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ngừng dùng làm Substrate"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Storage & Reset": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speicher & Zurücksetzen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu trữ và đặt lại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Substrate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substrate"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substrate"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Support": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Support"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hỗ trợ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Theme": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Design"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chủ đề"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "There isn't enough room in the tweak to point it at %@. Rename the substrate dylib in the Tweak Library to something shorter.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Im Tweak ist nicht genug Platz, um ihn auf %@ zu verweisen. Benenne die Substrate-dylib in der Tweak-Bibliothek kürzer um."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phần tùy chỉnh không đủ chỗ để trỏ tới %@. Hãy rút ngắn tên tệp dylib Substrate trong Thư viện tùy chỉnh."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This .deb uses %@ compression, which SwiftIPA can't unpack yet. Re-export it as a raw .dylib instead.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese .deb nutzt %@-Komprimierung, die SwiftIPA noch nicht entpacken kann. Exportiere sie stattdessen als .dylib."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA chưa giải nén được .deb dùng kiểu nén %@. Hãy xuất lại dưới dạng .dylib."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This certificate is a wildcard, so the original bundle ID is kept.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Zertifikat ist ein Wildcard-Zertifikat, daher bleibt die ursprüngliche Bundle-ID erhalten."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ hỗ trợ nhiều mã ứng dụng, nên giữ nguyên mã gốc."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Tweaks from a .deb that hook with CydiaSubstrate need ElleKit. Import ElleKit's .deb once and SwiftIPA injects it automatically whenever a tweak needs it. Long-press a tweak for more options.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweaks aus einer .deb, die mit CydiaSubstrate hooken, brauchen ElleKit. Importiere die .deb von ElleKit einmal und SwiftIPA injiziert es automatisch, wann immer ein Tweak es braucht. Halte einen Tweak gedrückt für mehr Optionen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phần tùy chỉnh .deb dùng CydiaSubstrate cần ElleKit. Khi đã nhập .deb của ElleKit, SwiftIPA sẽ dùng khi cần. Nhấn giữ để xem tùy chọn."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Tweaks from a .deb usually need ElleKit. Add ElleKit's .deb here too and it gets injected automatically.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tweaks aus einer .deb brauchen meist ElleKit. Füge hier auch die .deb von ElleKit hinzu, dann wird es automatisch injiziert."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phần tùy chỉnh .deb thường cần ElleKit. Thêm .deb của ElleKit tại đây để app dùng khi cần."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Type": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Art"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loại"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Use Bundle ID from Certificate": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bundle-ID vom Zertifikat verwenden"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng mã ứng dụng từ chứng chỉ"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Use as Substrate (ElleKit)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als Substrate verwenden (ElleKit)"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng làm Substrate (ElleKit)"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Uses the bundle ID from the provisioning profile of the certificate you sign with. Wildcard profiles keep the app's own ID.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwendet die Bundle-ID aus dem Provisioning-Profil des Zertifikats, mit dem du signierst. Bei Wildcard-Profilen bleibt die ID der App erhalten."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dùng mã ứng dụng trong hồ sơ cấp phép. Nếu hồ sơ hỗ trợ nhiều mã, ứng dụng giữ mã gốc."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "View Open Issues": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offene Issues ansehen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem các vấn đề đang mở"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "What happened, and what did you expect?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Was ist passiert und was hast du erwartet?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Điều gì đã xảy ra và anh mong đợi điều gì?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "What would you like SwiftIPA to do?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Was soll SwiftIPA können?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anh muốn SwiftIPA làm gì?"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "App Icon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Icon"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biểu tượng ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Custom Icon": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eigenes Icon"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biểu tượng tùy chỉnh"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Choose": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auswählen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Change": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ändern"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thay đổi"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't Use That Image": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bild konnte nicht verwendet werden"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không dùng được ảnh đó"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't load that image.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Bild konnte nicht geladen werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được ảnh đó."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Couldn't convert that image to PNG.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Bild konnte nicht in PNG umgewandelt werden."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không chuyển được ảnh đó sang PNG."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Signing Log": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Signier-Log"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhật ký ký ứng dụng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Show Log": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log anzeigen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem nhật ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Copy Log": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log kopieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sao chép nhật ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "zsign didn't print anything.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zsign hat nichts ausgegeben."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "zsign không ghi thông tin nào."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Export Original IPA": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original-IPA exportieren"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xuất IPA gốc"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Original IPA": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original-IPA"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPA gốc"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Recently Added": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt hinzugefügt"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mới thêm"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Recently Signed": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt signiert"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mới ký"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Size": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größe"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dung lượng"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Sort By": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sortieren nach"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sắp xếp theo"
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The install was cancelled.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Installation wurde abgebrochen."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã hủy cài đặt."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "This .p12 certificate isn't part of the provisioning profile. Apps signed with this pair won't install. Pick the profile that belongs to this certificate.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses .p12-Zertifikat gehört nicht zum Provisioning-Profil. Damit signierte Apps lassen sich nicht installieren. Wähle das Profil, das zu diesem Zertifikat gehört."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ .p12 không khớp với hồ sơ cấp phép. Hãy chọn hồ sơ đi cùng chứng chỉ này."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Choose the matching .p12 or .mobileprovision file.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn tệp .p12 hoặc .mobileprovision tương ứng."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "SwiftIPA could not read the selected file. Save a local copy in Files and try again.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SwiftIPA không đọc được tệp đã chọn. Lưu bản sao trên iPhone trong ứng dụng Tệp rồi thử lại."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The selected certificate or provisioning profile is larger than 4 MiB.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chứng chỉ hoặc hồ sơ cấp phép đã chọn lớn hơn 4 MiB."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "The selected file is empty.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tệp đã chọn không có dữ liệu."
+          }
+        }
+      },
+      "extractionState": "manual"
+    },
+    "Color Mode": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chế độ sáng/tối"
+          }
+        }
+      }
+    },
+    "Language": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ngôn ngữ"
+          }
+        }
+      }
+    },
+    "Follow iPhone": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theo iPhone"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

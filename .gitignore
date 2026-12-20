@@ -1,0 +1,13 @@
+.DS_Store
+build/
+DerivedData/
+*.xcodeproj
+Payload/
+*.ipa
+xcuserdata/
+Vendor/
+.build/
+.swiftpm/
+.xtool/
+xtool/
+ZSignKit/zsign
