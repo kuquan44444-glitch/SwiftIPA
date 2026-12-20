@@ -94,24 +94,35 @@ enum CertificateService {
         var rawItems: CFArray?
         let status = SecPKCS12Import(data as CFData, options as CFDictionary, &rawItems)
 
-        guard status == errSecSuccess else {
-            if status == errSecAuthFailed || status == -25264 {
-                throw CertificateServiceError.wrongPassword
+        if status == errSecSuccess, let items = rawItems as? [[String: Any]] {
+            // A container can include more than one imported item.
+            for item in items {
+                guard let identityValue = item[kSecImportItemIdentity as String],
+                      CFGetTypeID(identityValue as CFTypeRef) == SecIdentityGetTypeID() else { continue }
+                let identity = identityValue as! SecIdentity
+                var certificate: SecCertificate?
+                if SecIdentityCopyCertificate(identity, &certificate) == errSecSuccess,
+                   let certificate {
+                    return p12Info(for: certificate)
+                }
             }
-            throw CertificateServiceError.cannotReadP12
         }
 
-        guard let items = rawItems as? [[String: Any]], let first = items.first,
-              let identityValue = first[kSecImportItemIdentity as String],
-              CFGetTypeID(identityValue as CFTypeRef) == SecIdentityGetTypeID() else {
-            throw CertificateServiceError.cannotReadP12
+        // Read an otherwise valid container with the same library SwiftIPA uses
+        // for signing. No password guessing or changes to the provisioning checks.
+        if !password.utf8.contains(0),
+           let der = ZSignBridge.signingCertificate(fromPKCS12: data, password: password),
+           let certificate = SecCertificateCreateWithData(nil, der as CFData) {
+            return p12Info(for: certificate)
         }
-        let identity = identityValue as! SecIdentity
 
-        var certificate: SecCertificate?
-        SecIdentityCopyCertificate(identity, &certificate)
-        guard let certificate else { throw CertificateServiceError.cannotReadP12 }
+        if status == errSecAuthFailed || status == -25264 {
+            throw CertificateServiceError.wrongPassword
+        }
+        throw CertificateServiceError.cannotReadP12
+    }
 
+    private static func p12Info(for certificate: SecCertificate) -> P12Info {
         var commonName: CFString?
         SecCertificateCopyCommonName(certificate, &commonName)
 

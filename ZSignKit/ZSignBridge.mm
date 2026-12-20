@@ -9,6 +9,8 @@
 #include <openssl/x509.h>
 #include <openssl/pem.h>
 #include <openssl/pkcs12.h>
+#include "PKCS12CertificateReader.h"
+#include <openssl/err.h>
 #include <openssl/rsa.h>
 #include <openssl/evp.h>
 #include <openssl/x509v3.h>
@@ -314,6 +316,33 @@
 #else
     (void)certificateData;
     (void)wantsNotAfter;
+    return nil;
+#endif
+}
+
++ (NSData *)signingCertificateFromPKCS12Data:(NSData *)data password:(NSString *)password {
+#if SWIFTIPA_HAS_ZSIGN
+    if (data.length == 0 || data.length > 4 * 1024 * 1024) return nil;
+    ERR_clear_error();
+    X509 *certificate = SwiftIPAReadPKCS12Certificate(
+        static_cast<const unsigned char *>(data.bytes), data.length, password.UTF8String
+    );
+    if (!certificate) {
+        ERR_clear_error();
+        return nil;
+    }
+
+    unsigned char *encoded = nullptr;
+    int encodedLength = i2d_X509(certificate, &encoded);
+    NSData *result = encodedLength > 0 && encoded
+        ? [NSData dataWithBytes:encoded length:(NSUInteger)encodedLength] : nil;
+    OPENSSL_free(encoded);
+    X509_free(certificate);
+    ERR_clear_error();
+    return result;
+#else
+    (void)data;
+    (void)password;
     return nil;
 #endif
 }
